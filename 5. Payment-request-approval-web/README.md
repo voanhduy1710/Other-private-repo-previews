@@ -1,7 +1,5 @@
 # Payment Request Approval Web App
 
-> 🇻🇳 Tiếng Việt: [READMEVN.md](READMEVN.md)
-
 [![React](https://img.shields.io/badge/Frontend-React-blue.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/Language-TypeScript-blue.svg)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Build-Vite-646CFF.svg)](https://vitejs.dev/)
