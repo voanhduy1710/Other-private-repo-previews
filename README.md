@@ -86,6 +86,24 @@ An enterprise-grade data platform and automation engine orchestrating multi-chan
 
 ---
 
+### [5. Payment Request Approval Web App](5.%20Payment-request-approval-web)
+
+[![React](https://img.shields.io/badge/Frontend-React-blue.svg)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-blue.svg)](https://www.typescriptlang.org/)
+[![Express](https://img.shields.io/badge/Backend-Express-black.svg)](https://expressjs.com/)
+[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791.svg)](https://www.postgresql.org/)
+
+An internal payment-request and multi-step approval workflow app, with a public demo on invented data: [demo-dntt.vercel.app](https://demo-dntt.vercel.app).
+
+- **Stack:** React, TypeScript, Vite, TanStack Query, Zustand, Express, Kysely, PostgreSQL.
+- **Key Features:** Configurable request forms, multi-step approval engine, approval process designer with a sandbox test run, organization and permissions, accounting booking through a field mapping.
+
+![Payment Request Approval Preview](5.%20Payment-request-approval-web/Preview_0.png)
+
+*[Explore detailed tech stack & full project preview](5.%20Payment-request-approval-web)*
+
+---
+
 ## ✆ Contact
 
 - **Phone number:** +84 978 987 889
