@@ -8,11 +8,9 @@
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791.svg)](https://www.postgresql.org/)
 [![TanStack Query](https://img.shields.io/badge/Data-TanStack%20Query-FF4154.svg)](https://tanstack.com/query)
 
-Live demo (sample data): [demo-dntt.vercel.app](https://demo-dntt.vercel.app)
-
 An internal payment-request and approval workflow app: staff file payment, advance and purchase requests on
 configurable forms, and each request moves through a multi-step approval flow (department head, accounting, finance)
-until it is paid and booked to the ledger. The source code is private; this page shows the public demo, where every
+until it is paid and booked to the ledger. The source code is private; this page shows the public demo ([demo-dntt.vercel.app](https://demo-dntt.vercel.app)), where every
 name, company and number is invented.
 
 ---

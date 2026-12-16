@@ -10,11 +10,9 @@
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791.svg)](https://www.postgresql.org/)
 [![TanStack Query](https://img.shields.io/badge/Data-TanStack%20Query-FF4154.svg)](https://tanstack.com/query)
 
-Bản demo (dữ liệu mẫu): [demo-dntt.vercel.app](https://demo-dntt.vercel.app)
-
 Ứng dụng nội bộ cho đề nghị thanh toán và quy trình phê duyệt: nhân viên lập đề nghị thanh toán, tạm ứng, mua sắm
 theo biểu mẫu cấu hình được; mỗi đề nghị đi qua quy trình duyệt nhiều bước (trưởng phòng, kế toán, tài chính) đến khi
-được chi và hạch toán. Mã nguồn là riêng tư; trang này giới thiệu bản demo công khai, mọi tên, công ty và số liệu đều
+được chi và hạch toán. Mã nguồn là riêng tư; trang này giới thiệu bản demo công khai ([demo-dntt.vercel.app](https://demo-dntt.vercel.app)), mọi tên, công ty và số liệu đều
 là hư cấu.
 
 ---
